@@ -1,0 +1,9 @@
+C:\Users\richa\source\repos\Projects\SBDriveThru\MockPOSApp\bin\Debug\MockPOSApp.exe.config
+C:\Users\richa\source\repos\Projects\SBDriveThru\MockPOSApp\bin\Debug\MockPOSApp.exe
+C:\Users\richa\source\repos\Projects\SBDriveThru\MockPOSApp\bin\Debug\MockPOSApp.pdb
+C:\Users\richa\source\repos\Projects\SBDriveThru\MockPOSApp\obj\Debug\MockPOSApp.csproj.AssemblyReference.cache
+C:\Users\richa\source\repos\Projects\SBDriveThru\MockPOSApp\obj\Debug\MockPOSApp.Properties.Resources.resources
+C:\Users\richa\source\repos\Projects\SBDriveThru\MockPOSApp\obj\Debug\MockPOSApp.csproj.GenerateResource.cache
+C:\Users\richa\source\repos\Projects\SBDriveThru\MockPOSApp\obj\Debug\MockPOSApp.csproj.CoreCompileInputs.cache
+C:\Users\richa\source\repos\Projects\SBDriveThru\MockPOSApp\obj\Debug\MockPOSApp.exe
+C:\Users\richa\source\repos\Projects\SBDriveThru\MockPOSApp\obj\Debug\MockPOSApp.pdb
